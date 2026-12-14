@@ -1,6 +1,6 @@
 ###############################################################################
 # EXAME DE RECORRÊNCIA - ANÁLISE DE DADOS (UEM)
-# Factores associados ao estado vacinal de crianças com menos de 1 ano
+# Analise dos Factores associados ao estado vacinal de crianças com menos de 1 ano
 # IDS Moçambique 2022-23
 #
 # Estrutura:
